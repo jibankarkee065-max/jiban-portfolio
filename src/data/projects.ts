@@ -32,8 +32,8 @@ export const projects: ProjectItem[] = [
     image:
       "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200&auto=format&fit=crop",
     tech: ["Vite", "React", "TypeScript", "Tailwind", "shadcn/ui", "Firebase"],
-    // liveUrl: "https://your-portfolio.web.app",
-    // sourceUrl: "https://github.com/your-username/developer-portfolio",
+      liveUrl: "https://jibankarki.com.np",
+      sourceUrl: "https://github.com/jibankarkee065-max/jiban-portfolio",
     featured: true,
   },
 ]
