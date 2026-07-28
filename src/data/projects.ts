@@ -20,8 +20,8 @@ export const projects: ProjectItem[] = [
       "shadcn/ui",
       "React Query",
     ],
-    liveUrl: "https://your-bookmyroom.vercel.app",
-    sourceUrl: "https://github.com/your-username/bookmyroom",
+    // liveUrl: "https://your-bookmyroom.vercel.app",
+    // sourceUrl: "https://github.com/your-username/bookmyroom",
     featured: true,
   },
   {
