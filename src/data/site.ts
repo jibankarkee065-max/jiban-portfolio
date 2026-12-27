@@ -17,10 +17,9 @@ export const siteConfig: SiteConfig = {
   phone: "+977 9865099028",
   location: "Kathmandu, Nepal",
   logo: "/images/logo.png",
-  // Paste a Google Drive share link (or your own hosted PDF URL) so the
-  // "Resume" button opens the current version of your CV in a new tab.
-  resumeUrl:
-    "https://drive.google.com/file/d/PUT-YOUR-FILE-ID/view?usp=sharing",
+  // Local PDF served from public/Jiban-Karki-Resume.pdf (or paste a Google Drive
+  // share link) so the "Resume" button opens your CV in a new tab.
+  resumeUrl: "/Jiban-Karki-Resume.pdf",
   socials: [
     {
       label: "GitHub",
